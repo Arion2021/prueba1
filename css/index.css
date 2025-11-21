@@ -1,0 +1,144 @@
+*{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: large;
+    background-color: #fcfcfc;
+}
+
+
+
+nav{
+        background-color: #F5E5E1;
+        text-align: center;
+}
+
+a{
+    text-decoration: none;
+    color: #174143;
+    background-color: #F5E5E1;
+    margin: 0 25px;
+}
+
+a:hover {
+    color: #0f2c2d;
+    text-decoration: underline;
+}
+
+
+main{
+    display: flex;
+    height: 800px;
+    width: 100%;
+}
+
+main h1{
+    text-align: center;
+    background-color: #F5E5E1;
+    color: #174143;    
+}
+
+main .parrafo1{
+    text-align: justify;
+}
+
+main img {
+    display: block;
+    margin: 20px auto;  
+    width: 85%;
+    height: auto;
+    border-radius: 25px;
+}
+
+
+main div{
+    flex: 2;    
+}
+
+aside {
+    flex: 1;
+    text-align: center;
+}
+
+aside div.compra{
+    display: flex;
+    justify-content: flex-end;
+    padding-right: 10px;
+}
+
+.compra ul{
+    font-size: xx-small;
+}
+
+.compra li{
+    font-size: xx-small;
+}
+
+.soy h1{
+    text-align: center;
+    background-color: #F5E5E1 ;
+    color: #174143;
+}
+
+
+.soy p{
+    text-align: justify;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.soy img{
+    width: 70%;
+    padding-left: 10%;
+    padding-right: 10%;
+}
+
+.soy {
+text-align: center;
+margin-top: 80px;
+padding-top: 40px;
+}
+
+.soy ol {
+    display: inline-block;
+    text-align: left; 
+    font-size: x-large;
+}
+
+.soy table {
+    width: 70%;
+    margin: 0 auto;
+    border-collapse: collapse;
+    font-size: 30px;
+}
+
+.soy table tr:nth-child(odd) td {
+    background-color: #174143 ; 
+    color: #F5E5E1;
+}
+
+
+
+.soy table th,
+.soy table td {
+    border: 2px solid #174143;
+    padding: 12px;
+}
+
+.soy table th {
+    background-color: #F5E5E1;
+    color: #174143;
+    font-size: 33px;
+}
+
+footer {
+    background-color: #d3d3d3; 
+    color: #174143;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 50px;
+    font-size: large;
+}
+
+footer p {
+    background-color: #d3d3d3; 
+    margin: 0;
+}

@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/index.css" />
+    <title>YO</title>
+  </head>
+
+  <body>
+    <header>
+      <nav>
+        <a href="#quien_soy">Quien soy</a>
+        <a href="#aficiones">Aficiones</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="RRSS.html">RRSS</a>
+      </nav>
+    </header>
+
+    <main>
+      <div>     <!-- SECCION 1  -->
+        <h1>Introducción</h1>
+        <p class="parrafo1">
+          Me llamo Oscar y esta es una pequeña introducción sobre mí. Tengo 21
+          años y actualmente estudio DAW. Me considero una persona afortunada,
+          curiosa y con mucho interés por la Inteligencia Artificial. Busco
+          seguir creciendo tanto a nivel personal como profesional, aprendiendo
+          cada día más sobre este mundo tecnológico.
+        </p>
+
+        <img src="css/fotos/IA.png" alt="IA" />
+      </div>
+
+      <aside>  <!-- SECCION 2  -->
+        <form action="/action_page.php">
+          <br />
+          <fieldset>
+            <legend>Formulario</legend>
+            <label for="nombre">Nombre</label><br />
+            <input type="text" id="nombre" name="nombre" required /><br />
+
+            <label for="apellidos">Apellidos</label><br />
+            <input type="text" id="apellidos" name="apellidos" required /><br />
+
+            <label for="dni">DNI</label><br />
+            <input type="text" id="dni" name="dni" required /><br />
+
+            <label for="email">Email</label><br />
+            <input type="email" id="email" name="email" required /><br />
+
+            <label for="telefono">Teléfono</label><br />
+            <input type="tel" id="telefono" name="telefono" /><br />
+
+            <label for="ciudad">Ciudad</label><br />
+            <input type="text" id="ciudad" name="ciudad" /><br />
+
+            <label for="fecha">Fecha de nacimiento</label><br />
+            <input type="date" id="fecha" name="fecha" /><br />
+
+            <p>
+              Género:
+              <select name="genero">
+                <option value="M">Masculino</option>
+                <option value="F">Femenino</option>
+                <option value="O">Otro</option>
+              </select>
+            </p>
+
+            <p>
+              ¿Tienes coche?<br />
+              <input type="radio" name="coche" value="si" /> Sí<br />
+              <input type="radio" name="coche" value="no" /> No<br />
+            </p>
+
+            <label for="comentarios">Comentarios</label><br />
+            <textarea></textarea
+            ><br /><br />
+
+            <input type="submit" value="Enviar" />
+          </fieldset>
+        </form>
+
+        <div class="compra">
+          <ul>
+            Lista compra:
+            <li>Bimbo</li>
+            <li>Pavo</li>
+            <li>Gazpacho</li>
+            <li>Plátanos</li>
+            <li>Chocolate 85%</li>
+            <li>Yogures</li>
+          </ul>
+        </div>
+      </aside>
+    </main>
+
+    <!-- QUIEN SOY -->
+    <div class="soy" id="quien_soy">
+      <h1>QUIEN SOY</h1>
+      <p>
+        Soy una persona divertida, trabajadora y deportista. Aunque a veces soy
+        introvertido, tengo una personalidad curiosa y un buen sentido del
+        humor. Me encanta el deporte, especialmente el fútbol donde juego como
+        medio centro. También disfruto videojuegos de estrategia, shooters, y
+        los juegos de mesa como el Monopoly siendo este mi favorito. Estudio DAW,
+        anteriormente hize ASIR y tengo mucho interés en la Inteligencia
+        Artificial . Además, hablo bien inglés, algo que considero muy útil para mis estudios y mi futuro.
+      </p>
+
+      <img src="css/fotos/Logo_Monopoly.webp" alt="Monopoly logo" />
+      <br />
+      <br />
+    </div>
+
+    <!-- HABILIDADES -->
+    <div class="soy" id="habilidades">
+      <h1>HABILIDADES</h1>
+      <ol>
+        <li>Buen nivel de inglés</li>
+        <li>Pensamiento lógico y resolución de problemas</li>
+        <li>Trabajo en equipo</li>
+        <li>Manejo de ordenadores y sistemas</li>
+        <li>Conocimientos de HTML, CSS y fundamentos de programación</li>
+        <li>Capacidad de aprendizaje rápido</li>
+        <li>Creatividad</li>
+        <li>Organización y constancia en proyectos</li>
+      </ol>
+    </div>
+
+    <!-- AFICIONES -->
+    <div class="soy" id="aficiones">
+      <h1>AFICIONES</h1>
+      <table>
+        <tr>
+          <th>Afición</th>
+          <th>¿Solo o acompañado?</th>
+          <th>Horas/semana</th>
+        </tr>
+        <tr>
+          <td>Fútbol</td>
+          <td>Acompañado</td>
+          <td>4h</td>
+        </tr>
+        <tr>
+          <td>Videojuegos</td>
+          <td>Solo</td>
+          <td>6h</td>
+        </tr>
+        <tr>
+          <td>Juegos de mesa</td>
+          <td>Acompañado</td>
+          <td>2h</td>
+        </tr>
+        <tr>
+          <td>Series y cine</td>
+          <td>Solo o acompañado</td>
+          <td>5h</td>
+        </tr>
+        <tr>
+          <td>Música</td>
+          <td>Solo</td>
+          <td>130h</td>
+        </tr>
+        <tr>
+          <td>Gym</td>
+          <td>Solo</td>
+          <td>5h</td>
+        </tr>
+        <tr>
+          <td>Pensar</td>
+          <td>Solo</td>
+          <td>3h</td>
+        </tr>
+      </table>
+    </div>
+    <footer>
+      <p>2025 Oscar — Todos los derechos reservados.</p>
+    </footer>
+  </body>
+</html>
